@@ -13,7 +13,8 @@
     "test:ui": "vitest --ui",
     "test:run": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "coverage:open": "open coverage/index.html"
+    "coverage:open": "open coverage/index.html",
+    "math:evaluate": "node --disable-warning=ExperimentalWarning math-lab/tools/evaluate.ts"
   },
   "dependencies": {
     "@esotericsoftware/spine-pixi-v8": "^4.3.13",

@@ -48,7 +48,9 @@ export const PAYLINES: number[][] = [
   [2, 2, 2, 2],
 ];
 
-export const PAYTABLE: Record<string, Partial<Record<3 | 4, number>>> = {
+export type Paytable = Record<string, Partial<Record<3 | 4, number>>>;
+
+export const PAYTABLE: Paytable = {
   strawberry: { 3: 5, 4: 20 },
   'red-cherry': { 3: 3, 4: 10 },
   raspberry: { 3: 2, 4: 8 },
@@ -77,7 +79,7 @@ export function matrixFromStops(stops: number[]): SymbolKey[][] {
   return matrix;
 }
 
-export function evaluateWin(matrix: SymbolKey[][], bet: number): {
+export function evaluateWin(matrix: SymbolKey[][], bet: number, paytable: Paytable = PAYTABLE): {
   winAmount: number;
   winningCells: CellPosition[];
   lines: CellPosition[][];
@@ -87,7 +89,7 @@ export function evaluateWin(matrix: SymbolKey[][], bet: number): {
   const lines: CellPosition[][] = [];
 
   const addRun = (symbol: SymbolKey, cells: CellPosition[], count: 3 | 4): void => {
-    const multiplier = PAYTABLE[symbol]?.[count] ?? 0;
+    const multiplier = paytable[symbol]?.[count] ?? 0;
     if (multiplier <= 0) {
       return;
     }
@@ -136,7 +138,7 @@ export function evaluateWin(matrix: SymbolKey[][], bet: number): {
       continue;
     }
 
-    const multiplier = PAYTABLE[symbol]?.[3] ?? 0;
+    const multiplier = paytable[symbol]?.[3] ?? 0;
     if (multiplier <= 0) {
       continue;
     }

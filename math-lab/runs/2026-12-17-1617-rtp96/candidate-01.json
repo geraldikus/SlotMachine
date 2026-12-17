@@ -1,0 +1,145 @@
+{
+  "id": "candidate-01",
+  "basedOn": "strips-v4",
+  "reelStrips": [
+    [
+      "red-cherry",
+      "raspberry",
+      "strawberry",
+      "red-cherry",
+      "black-cherry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "black-berry-light",
+      "black-berry-light",
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "raspberry",
+      "red-cherry",
+      "black-cherry",
+      "raspberry"
+    ],
+    [
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "strawberry",
+      "red-cherry",
+      "raspberry",
+      "black-cherry",
+      "black-berry-light",
+      "raspberry",
+      "black-berry-light",
+      "red-cherry",
+      "black-berry-dark",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-dark",
+      "strawberry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "black-cherry",
+      "red-cherry",
+      "raspberry"
+    ],
+    [
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-light",
+      "red-cherry",
+      "raspberry",
+      "strawberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "black-cherry",
+      "raspberry",
+      "black-berry-light",
+      "black-berry-light",
+      "raspberry",
+      "red-cherry",
+      "strawberry",
+      "black-cherry",
+      "raspberry",
+      "black-berry-light",
+      "black-berry-dark",
+      "black-berry-light",
+      "red-cherry"
+    ],
+    [
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-dark",
+      "red-cherry",
+      "raspberry",
+      "strawberry",
+      "black-berry-dark",
+      "black-berry-dark",
+      "black-berry-dark",
+      "red-cherry",
+      "black-cherry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "strawberry",
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-light"
+    ]
+  ],
+  "paytable": {
+    "strawberry": {
+      "3": 5,
+      "4": 20
+    },
+    "red-cherry": {
+      "3": 3,
+      "4": 10
+    },
+    "raspberry": {
+      "3": 2,
+      "4": 8
+    },
+    "black-cherry": {
+      "3": 3,
+      "4": 10
+    },
+    "black-berry-dark": {
+      "3": 2,
+      "4": 6
+    },
+    "black-berry-light": {
+      "3": 2,
+      "4": 6
+    }
+  },
+  "changes": [
+    "Reel 2, position 12: raspberry → black-berry-dark",
+    "Reel 2, position 21: raspberry → black-cherry",
+    "Reel 3, position 13: red-cherry → black-berry-light",
+    "Reel 3, position 20: red-cherry → black-berry-light",
+    "Reel 2, position 8: red-cherry → black-berry-light",
+    "Reel 3, position 22: raspberry → black-berry-light"
+  ],
+  "rationale": "Hit rate and RTP were both too high, driven by red-cherry and raspberry. Swapping 3 raspberry and 3 red-cherry cells on the middle reels 2-3 (which every 3-of-a-kind line needs) for rarer dark symbols cuts frequent small wins; the paytable stays untouched, so the max win and big-win share are preserved."
+}

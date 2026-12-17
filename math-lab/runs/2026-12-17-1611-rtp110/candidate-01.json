@@ -1,0 +1,142 @@
+{
+  "id": "candidate-01",
+  "basedOn": "strips-v4",
+  "reelStrips": [
+    [
+      "red-cherry",
+      "raspberry",
+      "strawberry",
+      "red-cherry",
+      "black-cherry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "black-berry-light",
+      "black-berry-light",
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "raspberry",
+      "red-cherry",
+      "black-cherry",
+      "raspberry"
+    ],
+    [
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "strawberry",
+      "red-cherry",
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-light",
+      "red-cherry",
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-dark",
+      "strawberry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "raspberry",
+      "red-cherry",
+      "raspberry"
+    ],
+    [
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-light",
+      "red-cherry",
+      "raspberry",
+      "strawberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "black-cherry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-light",
+      "raspberry",
+      "red-cherry",
+      "strawberry",
+      "black-cherry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry"
+    ],
+    [
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-dark",
+      "red-cherry",
+      "raspberry",
+      "strawberry",
+      "black-berry-dark",
+      "black-berry-dark",
+      "black-berry-dark",
+      "red-cherry",
+      "black-cherry",
+      "raspberry",
+      "red-cherry",
+      "black-berry-dark",
+      "raspberry",
+      "red-cherry",
+      "strawberry",
+      "raspberry",
+      "black-cherry",
+      "red-cherry",
+      "raspberry",
+      "black-berry-light"
+    ]
+  ],
+  "paytable": {
+    "strawberry": {
+      "3": 5,
+      "4": 20
+    },
+    "red-cherry": {
+      "3": 2,
+      "4": 10
+    },
+    "raspberry": {
+      "3": 2,
+      "4": 6
+    },
+    "black-cherry": {
+      "3": 2,
+      "4": 10
+    },
+    "black-berry-dark": {
+      "3": 2,
+      "4": 6
+    },
+    "black-berry-light": {
+      "3": 2,
+      "4": 6
+    }
+  },
+  "changes": [
+    "red-cherry x3: 3 -> 2",
+    "raspberry x4: 8 -> 6",
+    "black-cherry x3: 3 -> 2"
+  ],
+  "rationale": "Paytable-only change, so strips and hit rate (34.58%) stay as in strips-v4. Cutting red-cherry x3 and raspberry x4 (the two symbols that make up ~80% of RTP) brings RTP from 128.1% to ~110.6%, and black-cherry x3 3->2 trims the last ~0.7 pp into the 109.5-110.5% band. Red-cherry x4 stays at 10 so big wins (>=10x) remain ~2.2% of spins."
+}
